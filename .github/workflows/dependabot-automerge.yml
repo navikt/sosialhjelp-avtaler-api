@@ -10,7 +10,7 @@ jobs:
     permissions: {}
     uses: navikt/sosialhjelp-ci/.github/workflows/dependabot_automerge.yml@main
     with: 
-      ignored-dependencies: kotlin, ktor
+      ignored-dependencies: org.jetbrains.kotlin.jvm
     secrets:
       CLIENT_ID: ${{ vars.CLIENT_ID }}
       PRIVATE_KEY: ${{ secrets.PRIVATE_KEY }}

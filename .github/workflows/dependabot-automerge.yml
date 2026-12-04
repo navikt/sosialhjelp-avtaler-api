@@ -1,0 +1,16 @@
+name: Dependabot Automerge
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+jobs:
+  automerge:
+    permissions: {}
+    uses: navikt/sosialhjelp-ci/.github/workflows/dependabot_automerge.yml@main
+    with: 
+      ignored-dependencies: kotlin, ktor
+    secrets:
+      CLIENT_ID: ${{ vars.CLIENT_ID }}
+      PRIVATE_KEY: ${{ secrets.PRIVATE_KEY }}

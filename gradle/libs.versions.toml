@@ -2,16 +2,16 @@
 apache-poi = "6.0.0"
 digipostSignatureApiClient = "7.0.10"
 flywaydb = "13.13.0"
-googleCloudLibraries = "26.94.0"
-googleCloudSecretManager = "2.103.0"
+googleCloudLibraries = "26.95.0"
+googleCloudSecretManager = "2.104.0"
 hikari = "7.1.0"
 fasterxml_jackson = "2.23.0"
 jackson = "3.3.0"
-jaxbApi = "4.0.5"
+jaxbApi = "4.0.6"
 koin = "4.2.2"
 konfig = "1.6.10.0"
 kotest = "6.2.7"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinSerializationPlugin = "1.13.0"
 kotliquery = "1.9.1"
 ktor = "3.6.2"
@@ -123,6 +123,6 @@ test = [
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlin-plugin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
-ktlint = "org.jlleitschuh.gradle.ktlint:14.2.0"
+ktlint = "org.jlleitschuh.gradle.ktlint:15.0.0"
 ktor = { id = "io.ktor.plugin", version.ref = "ktor" }
 version-catalog-update = { id = "nl.littlerobots.version-catalog-update", version.ref = "version-catalog-update" }

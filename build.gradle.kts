@@ -16,6 +16,9 @@ buildscript {
     configurations.classpath {
         resolutionStrategy.force("org.codehaus.plexus:plexus-utils:4.3.0")
         resolutionStrategy.force("com.fasterxml.jackson.core:jackson-core:2.23.0")
+        resolutionStrategy.force("com.google.guava:guava:33.7.2-jre")
+        resolutionStrategy.force("org.apache.logging.log4j:log4j-core:2.26.1")
+        resolutionStrategy.force("org.apache.logging.log4j:log4j-api:2.26.1")
     }
 }
 
